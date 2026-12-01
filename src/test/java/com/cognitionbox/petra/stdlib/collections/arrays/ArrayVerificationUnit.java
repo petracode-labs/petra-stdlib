@@ -5,10 +5,6 @@ import com.cognitionbox.petra.ast.terms.Base;
 
 @Base
 public class ArrayVerificationUnit implements VerificationUnit<Array> {
-    @Override
-    public Array target() {
-        return array;
-    }
 
     private final int capacity = 10;
     private final Array array = new Array(capacity);

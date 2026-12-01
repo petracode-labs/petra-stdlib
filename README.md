@@ -12,7 +12,7 @@ For full background on the Petra paradigm, see the [What is Petra? Guide](https:
 
 - **Intentionally Lightweight:** Contains only essential verified primitives to keep computational verification overhead to a minimum.
 - **Verified Collections & ADTs:** Standardised, formally verified collections (lists, maps, sets) and abstract data structures for reachability and protocol verification.
-- **Polyglot Roadmap:** Initial core focus on **Java** and **C++**, expanding outward to additional mainstream and systems languages. The intention is to align implementations across all supported languages, which is possible as **Petra Coord / Base** are simplified subsets of OOP subsets. 
+- **Polyglot Roadmap:** Initial core focus on **Java** and **C++**, expanding outward to additional mainstream and systems languages. The intention is to align implementations across all supported languages, which is possible as **Petra Coord / Base** are simplified subsets of OOP subsets.
 - **Ecosystem Requirement:** Functions as a required dependency across `petra-examples` and related Petra modules.
 
 ---
@@ -29,7 +29,7 @@ In order to successfully compile and build the project locally you will need to 
 <dependency>
    <groupId>com.cognitionbox.petra</groupId>
    <artifactId>petra-verifier</artifactId>
-   <version>0.2.8-SNAPSHOT</version>
+   <version>0.2.91-SNAPSHOT</version>
  </dependency>
 ```
 
@@ -45,5 +45,5 @@ Then, add the following dependency to the `pom.xml` of your `petra-examples` pro
 <dependency>
     <groupId>com.cognitionbox.petra.stdlib</groupId>
     <artifactId>petra-stdlib</artifactId>
-    <version>0.0.2</version>
+    <version>0.0.24</version>
 </dependency>

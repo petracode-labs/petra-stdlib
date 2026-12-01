@@ -6,7 +6,7 @@
 
 <groupId>com.cognitionbox.petra.stdlib</groupId>
 <artifactId>petra-stdlib</artifactId>
-<version>0.0.2</version>
+<version>0.0.24</version>
 <build>
     <plugins>
         <plugin>
@@ -29,26 +29,6 @@
                   <useManifestOnlyJar>false</useManifestOnlyJar>
              </configuration>
          </plugin>
-         <!-- Deletes compiled test bytecode so Surefire loads from petra-verifier.jar -->
-        <plugin>
-            <groupId>org.apache.maven.plugins</groupId>
-            <artifactId>maven-antrun-plugin</artifactId>
-            <version>3.1.0</version>
-            <executions>
-                <execution>
-                    <phase>process-test-classes</phase>
-                    <goals>
-                        <goal>run</goal>
-                    </goals>
-                    <configuration>
-                        <target>
-                            <delete file="${project.build.testOutputDirectory}/com/cognitionbox/petra/ast/interp/junit/tasks/PetraTask.class" />
-                            <delete file="${project.build.testOutputDirectory}/com/cognitionbox/petra/ast/interp/PetraVerification.class" />
-                        </target>
-                    </configuration>
-                </execution>
-            </executions>
-        </plugin>
     </plugins>
 </build>
 
@@ -71,7 +51,7 @@
     <dependency>
        <groupId>com.cognitionbox.petra</groupId>
        <artifactId>petra-verifier</artifactId>
-       <version>0.2.8</version>
+       <version>0.2.91</version>
      </dependency>
     <dependency>
         <groupId>junit</groupId>
