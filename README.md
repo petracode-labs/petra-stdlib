@@ -29,7 +29,7 @@ In order to successfully compile and build the project locally you will need to 
 <dependency>
    <groupId>com.cognitionbox.petra</groupId>
    <artifactId>petra-verifier</artifactId>
-   <version>0.2.8-SNAPSHOT</version>
+   <version>0.2.91-SNAPSHOT</version>
  </dependency>
 ```
 
@@ -45,5 +45,5 @@ Then, add the following dependency to the `pom.xml` of your `petra-examples` pro
 <dependency>
     <groupId>com.cognitionbox.petra.stdlib</groupId>
     <artifactId>petra-stdlib</artifactId>
-    <version>0.0.2</version>
+    <version>0.0.24</version>
 </dependency>
