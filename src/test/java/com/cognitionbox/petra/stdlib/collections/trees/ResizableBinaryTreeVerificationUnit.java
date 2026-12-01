@@ -10,11 +10,6 @@ public class ResizableBinaryTreeVerificationUnit implements VerificationUnit<Res
     private final Object element = new Object();
     private int index;
 
-    @Override
-    public ResizableBinaryTree<Object> target() {
-        return tree;
-    }
-
     // --- Root Construction ---
 
     public void verifySetRootValid() {

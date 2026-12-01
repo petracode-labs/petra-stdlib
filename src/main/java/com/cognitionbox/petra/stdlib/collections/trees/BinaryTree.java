@@ -1,16 +1,16 @@
 package com.cognitionbox.petra.stdlib.collections.trees;
 
 import com.cognitionbox.petra.ast.terms.Base;
-import com.cognitionbox.petra.stdlib.collections.arrays.ArrayListV2;
+import com.cognitionbox.petra.stdlib.collections.arrays.ArrayList;
 
 @Base
 public final class BinaryTree<T> {
     public static final int NONE = -1;
 
-    private final ArrayListV2<T> values;
-    private final ArrayListV2<Integer> left;
-    private final ArrayListV2<Integer> right;
-    private final ArrayListV2<Integer> parent;
+    private final ArrayList<T> values;
+    private final ArrayList<Integer> left;
+    private final ArrayList<Integer> right;
+    private final ArrayList<Integer> parent;
     private int root;
 
 //    public BinaryTree() {
@@ -19,10 +19,10 @@ public final class BinaryTree<T> {
 
     public BinaryTree(final int initialCapacity) {
         assert initialCapacity > 0 : "Initial capacity must be greater than zero";
-        this.values = new ArrayListV2<>(initialCapacity);
-        this.left = new ArrayListV2<>(initialCapacity);
-        this.right = new ArrayListV2<>(initialCapacity);
-        this.parent = new ArrayListV2<>(initialCapacity);
+        this.values = new ArrayList<>(initialCapacity);
+        this.left = new ArrayList<>(initialCapacity);
+        this.right = new ArrayList<>(initialCapacity);
+        this.parent = new ArrayList<>(initialCapacity);
         this.root = NONE;
     }
 
@@ -51,47 +51,47 @@ public final class BinaryTree<T> {
 
     public T getValue(final int nodeIndex) {
         assert isValidNode(nodeIndex) : "Invalid node index";
-        return this.values.getAt(nodeIndex);
+        return this.values.get(nodeIndex);
     }
 
     public void setValue(final int nodeIndex, final T value) {
         assert isValidNode(nodeIndex) : "Invalid node index";
-        this.values.setAt(nodeIndex, value);
+        this.values.set(nodeIndex, value);
     }
 
     public int getLeft(final int nodeIndex) {
         assert isValidNode(nodeIndex) : "Invalid node index";
-        return this.left.getAt(nodeIndex);
+        return this.left.get(nodeIndex);
     }
 
     public int getRight(final int nodeIndex) {
         assert isValidNode(nodeIndex) : "Invalid node index";
-        return this.right.getAt(nodeIndex);
+        return this.right.get(nodeIndex);
     }
 
     public int getParent(final int nodeIndex) {
         assert isValidNode(nodeIndex) : "Invalid node index";
-        return this.parent.getAt(nodeIndex);
+        return this.parent.get(nodeIndex);
     }
 
     public boolean hasLeft(final int nodeIndex) {
         assert isValidNode(nodeIndex) : "Invalid node index";
-        return this.left.getAt(nodeIndex) != NONE;
+        return this.left.get(nodeIndex) != NONE;
     }
 
     public boolean hasRight(final int nodeIndex) {
         assert isValidNode(nodeIndex) : "Invalid node index";
-        return this.right.getAt(nodeIndex) != NONE;
+        return this.right.get(nodeIndex) != NONE;
     }
 
     public boolean hasParent(final int nodeIndex) {
         assert isValidNode(nodeIndex) : "Invalid node index";
-        return this.parent.getAt(nodeIndex) != NONE;
+        return this.parent.get(nodeIndex) != NONE;
     }
 
     public boolean isLeaf(final int nodeIndex) {
         assert isValidNode(nodeIndex) : "Invalid node index";
-        return this.left.getAt(nodeIndex) == NONE && this.right.getAt(nodeIndex) == NONE;
+        return this.left.get(nodeIndex) == NONE && this.right.get(nodeIndex) == NONE;
     }
 
     // --- Tree Construction ---
@@ -111,7 +111,7 @@ public final class BinaryTree<T> {
         assert !hasLeft(parentIndex) : "Parent already has a left child";
 
         final int childIndex = allocateNode(value, parentIndex);
-        this.left.setAt(parentIndex, childIndex);
+        this.left.set(parentIndex, childIndex);
         return childIndex;
     }
 
@@ -120,7 +120,7 @@ public final class BinaryTree<T> {
         assert !hasRight(parentIndex) : "Parent already has a right child";
 
         final int childIndex = allocateNode(value, parentIndex);
-        this.right.setAt(parentIndex, childIndex);
+        this.right.set(parentIndex, childIndex);
         return childIndex;
     }
 

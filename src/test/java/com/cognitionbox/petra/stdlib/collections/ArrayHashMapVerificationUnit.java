@@ -11,11 +11,6 @@ public class ArrayHashMapVerificationUnit implements VerificationUnit<ArrayHashM
     private final Object value = new Object();
     private int key;
 
-    @Override
-    public ArrayHashMap<Integer, Object> target() {
-        return map;
-    }
-
     public void verifyPutValid() {
         if (key > 0 && key < 10) {
             map.put(key, value);

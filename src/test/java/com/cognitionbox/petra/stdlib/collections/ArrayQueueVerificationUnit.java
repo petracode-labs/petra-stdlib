@@ -9,11 +9,6 @@ public class ArrayQueueVerificationUnit implements VerificationUnit<ArrayQueue<O
     private final ArrayQueue<Object> queue = new ArrayQueue<>(capacity);
     private final Object element = new Object();
 
-    @Override
-    public ArrayQueue<Object> target() {
-        return queue;
-    }
-
     public void verifyEnqueueValid() {
         if (!queue.isFull()) {
             queue.enqueue(element);

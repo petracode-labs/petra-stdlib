@@ -8,11 +8,6 @@ public class ResizableArrayVerificationUnit implements VerificationUnit<Resizabl
     private int capacity;
     private int index;
 
-    @Override
-    public ResizableArray target() {
-        return null;
-    }
-
     public void verifyAllocate() {
         if (capacity > 0) {
             final ResizableArray array = new ResizableArray(capacity);
@@ -54,13 +49,15 @@ public class ResizableArrayVerificationUnit implements VerificationUnit<Resizabl
             // 1. Pre-condition: Valid initial capacity
             assert array.size() == 0;
 
+            float x = 9.5f;
             // 2. Inductive Step: Guarded Allocation
             while (array.size() < array.capacity()) {
                 array.allocate(0);
+                x = x + 0.5f;
                 assert array.size() <= array.capacity();
             }
             // 3. Post-condition: Invariant preservation
-            assert array.size() == array.capacity();
+            assert array.size() == array.capacity() && (x==(array.capacity()*0.5f)+9.5);
 
             if (index >= 0 && index < array.size()) {
                 array.set(index, 0);

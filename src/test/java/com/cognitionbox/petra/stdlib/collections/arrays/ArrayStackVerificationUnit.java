@@ -10,11 +10,6 @@ public class ArrayStackVerificationUnit implements VerificationUnit<ArrayStack<O
     private final ArrayStack<Object> stack = new ArrayStack<>(capacity);
     private final Object element = new Object();
 
-    @Override
-    public ArrayStack<Object> target() {
-        return stack;
-    }
-
     public void verifyPushValid() {
         if (!stack.isFull()) {
             stack.push(element);

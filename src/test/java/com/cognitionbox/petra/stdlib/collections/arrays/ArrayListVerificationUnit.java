@@ -4,16 +4,11 @@ import com.cognitionbox.petra.ast.interp.VerificationUnit;
 import com.cognitionbox.petra.ast.terms.Base;
 
 @Base
-public class ArrayListV1VerificationUnit implements VerificationUnit<ArrayListV1<Object>> {
+public class ArrayListVerificationUnit implements VerificationUnit<ArrayList<Object>> {
     private final int initialCapacity = 2;
-    private final ArrayListV1<Object> list = new ArrayListV1<>(initialCapacity);
+    private final ArrayList<Object> list = new ArrayList<>(initialCapacity);
     private final Object element = new Object();
     private int index;
-
-    @Override
-    public ArrayListV1<Object> target() {
-        return list;
-    }
 
     public void verifyAdd() {
         list.add(element);

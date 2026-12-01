@@ -9,11 +9,6 @@ public class IntStackVerificationUnit implements VerificationUnit<IntStack> {
     private final IntStack stack = new IntStack(capacity);
     private int item;
 
-    @Override
-    public IntStack target() {
-        return stack;
-    }
-
     public void verifyPushValid() {
         stack.push(item);
     }

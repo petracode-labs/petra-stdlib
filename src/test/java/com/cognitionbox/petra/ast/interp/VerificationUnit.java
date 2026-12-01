@@ -1,7 +1,7 @@
 package com.cognitionbox.petra.ast.interp;
 
 public interface VerificationUnit<T> {
-    T target();
+//    T target();
 
     default void assertTrue(Runnable runnable){
         runnable.run();

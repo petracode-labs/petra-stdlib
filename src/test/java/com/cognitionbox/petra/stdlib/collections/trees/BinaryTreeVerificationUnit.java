@@ -10,14 +10,6 @@ public class BinaryTreeVerificationUnit implements VerificationUnit<BinaryTree<O
     private final Object element = new Object();
     private int index;
 
-//    public BinaryTreeVerificationUnit(){
-//        assert index > 0 && index < 100;
-//    }
-    @Override
-    public BinaryTree<Object> target() {
-        return tree;
-    }
-
     // --- Root Construction ---
 
     public void verifySetRootValid() {
