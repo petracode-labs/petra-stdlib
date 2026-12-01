@@ -10,7 +10,7 @@ public interface VerificationUnit<T> {
         try {
             runnable.run();
         } catch (AssertionError e){
-            // swallow exception
+            // swallow exception to allow assertion failure expectation
         }
     }
 }
