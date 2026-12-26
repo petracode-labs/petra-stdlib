@@ -69,9 +69,14 @@
 
 <dependencies>
     <dependency>
+        <groupId>com.github.javaparser</groupId>
+        <artifactId>javaparser-core</artifactId>
+        <version>3.23.0</version>
+    </dependency>
+    <dependency>
        <groupId>com.cognitionbox.petra</groupId>
        <artifactId>petra-verifier</artifactId>
-       <version>0.2.91</version>
+       <version>0.3.1</version>
      </dependency>
     <dependency>
         <groupId>junit</groupId>
